@@ -1,4 +1,4 @@
- PUGH CHART \red
+ PUGH CHART 
 <img width="702" height="180" alt="iipvfqdt uza" src="https://github.com/user-attachments/assets/7c0c31b0-c2fe-44e6-bf00-0f18ebfda237" />
   5.1 JUSTIFICATION FOR SCORE GIVEN 
 <img width="943" height="423" alt="0gfydxsv th4" src="https://github.com/user-attachments/assets/63c07e08-dc74-40b3-b336-dc4e187b50bd" />
