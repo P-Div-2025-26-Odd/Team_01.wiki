@@ -177,7 +177,6 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Basic Survey and Requirements</title>
 
 <style>
 body {
