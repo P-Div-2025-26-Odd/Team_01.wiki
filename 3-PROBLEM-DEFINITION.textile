@@ -1,0 +1,379 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Question and Answer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page">
+
+  <!-- LEFT VERTICAL SECTION -->
+  <div class="vertical-title">
+    3.2<br>BASIC SURVEY AND REQUIREMENTS
+  </div>
+
+  <!-- MAIN TABLE -->
+  <table class="main-table">
+    <tr>
+      <th class="slno">SL.NO</th>
+      <th class="questions">Questions</th>
+      <th class="answers">Answers</th>
+      <th class="obj">Objective</th>
+      <th class="func">Function</th>
+      <th class="cons">Constraint</th>
+    </tr>
+
+    <tr>
+      <td>1</td>
+      <td>Is it automatic or manual?</td>
+      <td>Automatic</td>
+      <td>✔</td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td>2</td>
+      <td>Is it fixed or portable?</td>
+      <td>Fixed</td>
+      <td>✔</td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td>3</td>
+      <td>Is it durable?</td>
+      <td>Yes</td>
+      <td>✔</td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td>4</td>
+      <td>Should it create dynamic movement?</td>
+      <td>Dynamic motion</td>
+      <td>✔</td>
+      <td>✔</td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td>5</td>
+      <td>Does it have a long life?</td>
+      <td>Yes</td>
+      <td>✔</td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td>6</td>
+      <td>How is the base?</td>
+      <td>Stable base</td>
+      <td>✔</td>
+      <td></td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td>7</td>
+      <td>What is the budget range?</td>
+      <td>Under 5000</td>
+      <td></td>
+      <td></td>
+      <td>✔</td>
+    </tr>
+
+    <tr>
+      <td>8</td>
+      <td>What is the weight of the model?</td>
+      <td>Around 500g</td>
+      <td></td>
+      <td></td>
+      <td>✔</td>
+    </tr>
+
+    <tr>
+      <td>9</td>
+      <td>What are the dimensions?</td>
+      <td>1.5ft × 1.5ft × 2ft</td>
+      <td></td>
+      <td></td>
+      <td>✔</td>
+    </tr>
+
+    <tr>
+      <td>10</td>
+      <td>How much electricity is consumed?</td>
+      <td>20W–30W</td>
+      <td></td>
+      <td></td>
+      <td>✔</td>
+    </tr>
+
+    <tr>
+      <td>11</td>
+      <td>What is RPM of rotors?</td>
+      <td>35–60 rpm</td>
+      <td></td>
+      <td>✔</td>
+      <td>✔</td>
+    </tr>
+
+    <tr>
+      <td>12</td>
+      <td>What is direction of rotation?</td>
+      <td>Clockwise & anticlockwise</td>
+      <td></td>
+      <td>✔</td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td>13</td>
+      <td>Will it generate power?</td>
+      <td>Yes</td>
+      <td></td>
+      <td>✔</td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td>14</td>
+      <td>What is mechanism of rotation?</td>
+      <td>Gears and bearings</td>
+      <td></td>
+      <td>✔</td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td>15</td>
+      <td>Does it have sensor?</td>
+      <td>Motion sensor</td>
+      <td></td>
+      <td>✔</td>
+      <td></td>
+    </tr>
+
+    <tr>
+      <td>16</td>
+      <td>Will it create sound?</td>
+      <td>Yes, pleasant sound</td>
+      <td></td>
+      <td>✔</td>
+      <td></td>
+    </tr>
+
+  </table>
+</div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Basic Survey and Requirements</title>
+
+<style>
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #2b6cb0;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    color: #333;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+.slno {
+    width: 10%;
+    text-align: center;
+    font-weight: bold;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+    text-align: justify;
+}
+</style>
+</head>
+
+<body>
+
+<!-- BASIC SURVEY AND REQUIREMENTS -->
+<div class="container">
+<h2>Basic Survey and Requirements</h2>
+
+<table>
+<tr>
+<th class="slno">SL NO</th>
+<th>Observation from Surveys</th>
+<th>Requirements</th>
+</tr>
+
+<tr>
+<td class="slno">1</td>
+<td>Weight of Model</td>
+<td>It should be easily transportable</td>
+</tr>
+
+<tr>
+<td class="slno">2</td>
+<td>Cost</td>
+<td>The model should be built within the given budget</td>
+</tr>
+
+<tr>
+<td class="slno">3</td>
+<td>Materials to be Used</td>
+<td>The materials to build with should be non-toxic</td>
+</tr>
+
+<tr>
+<td class="slno">4</td>
+<td>Durability</td>
+<td>The model should at least run for 3 hours</td>
+</tr>
+</table>
+</div>
+
+<!-- IDENTIFYING CLIENT'S OBJECTIVES -->
+<div class="container">
+<h2>3.3 Identifying Client's Objectives</h2>
+
+<table>
+<tr>
+<th class="slno">SL. NO.</th>
+<th>Objective</th>
+</tr>
+
+<tr><td class="slno">1</td><td>The machine is automatic</td></tr>
+<tr><td class="slno">2</td><td>The machine is fixed</td></tr>
+<tr><td class="slno">3</td><td>It is durable</td></tr>
+<tr><td class="slno">4</td><td>Creates a dynamic movement</td></tr>
+<tr><td class="slno">5</td><td>It has a long life</td></tr>
+<tr><td class="slno">6</td><td>It has a stable base</td></tr>
+</table>
+</div>
+
+<!-- PROBLEM DEFINITION 1.1 -->
+<div class="container">
+<h2>Problem Definition – Version 1.1</h2>
+
+<p>
+Design a semi-automatic kinetic sculpture which is fixed with a stable base
+and should create some dynamic movements. It should have a long life.
+</p>
+</div>
+
+<!-- IDENTIFYING CONSTRAINTS -->
+<div class="container">
+<h2>3.4 Identifying Constraints</h2>
+
+<table>
+<tr>
+<th class="slno">SL. NO.</th>
+<th>Constraints</th>
+</tr>
+
+<tr><td class="slno">1</td><td>The budget is over 5000 Rs</td></tr>
+<tr><td class="slno">2</td><td>The weight is around 500 g</td></tr>
+<tr><td class="slno">3</td><td>The dimension is 1.5 ft × 1.5 ft × 2 ft</td></tr>
+<tr><td class="slno">4</td><td>It consumes electricity around 20 W – 30 W</td></tr>
+<tr><td class="slno">5</td><td>It rotates at over 35 rpm to 60 rpm</td></tr>
+</table>
+</div>
+
+<!-- PROBLEM DEFINITION 1.2 -->
+<div class="container">
+<h2>Problem Definition 1.2</h2>
+
+<p>
+Design a semi-automatic kinetic sculpture which is fixed with a stable base
+and should create some dynamic movements, and it should have a long life.
+The machine must not exceed the volume of 5 cubic feet, the budget to build
+should not exceed Rs. 4000, it should work for 3 hours continuously, the
+weight should be around 500 g, and consume electricity around 20 W to 30 W
+and rotate about 35 rpm to 60 rpm.
+</p>
+</div>
+
+<!-- FUNCTIONS -->
+<div class="container">
+<h2>Functions</h2>
+
+<table>
+<tr>
+<th class="slno">SL. NO.</th>
+<th>Functions</th>
+</tr>
+
+<tr><td class="slno">1</td><td>It rotates clockwise and anticlockwise</td></tr>
+<tr><td class="slno">2</td><td>It generates power</td></tr>
+<tr><td class="slno">3</td><td>It rotates with gears and bearing</td></tr>
+<tr><td class="slno">4</td><td>It creates a sound</td></tr>
+<tr><td class="slno">5</td><td>It senses the motion around it</td></tr>
+</table>
+</div>
+
+<!-- PROBLEM DEFINITION 1.3 -->
+<div class="container">
+<h2>Problem Definition – Version 1.3</h2>
+
+<p>
+Design a semi-automatic kinetic sculpture, which is fixed with a stable base
+and should create some dynamic movements, and it should have a long life.
+The machine must not exceed a volume of 5 cubic feet. The budget for building
+should not exceed Rs. 4000. It should operate continuously for 3 hours,
+weigh around 500 g, consume electricity between 20 W and 30 W, and rotate
+at a speed of 35 rpm to 60 rpm. The machine should rotate clockwise or
+counterclockwise, generate power, create sound, and sense the motion around it.
+</p>
+</div>
+
+</body>
+</html>
